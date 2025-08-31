@@ -1,0 +1,97 @@
+/* 基础设置 */
+.container{
+    width: 1190px;
+    margin: 0 auto;
+    font-family: PingFang SC;
+}
+/* #region 顶部导航条 */
+.topbar{
+    height: 30px;
+    background-color: #ECECEC;
+}
+.topbar .container{
+    font-family: PingFang SC;
+    color: #666666;
+}
+.topbar span,.topbar a{
+    font-size: 12px;
+}
+.welcome{
+    font-size: 0px;
+    height: 30px;
+    line-height: 30px;
+}
+.topbar .hello{
+    margin-right: 28px;
+}
+.topbar .login{
+    padding-right: 10px;
+    border-right: 1px solid #666666;
+}
+.topbar .register{
+    margin-left: 10px;
+}
+.top-nav a{
+    padding: 0 15px;
+    font-size: 12px;
+    border-right: 1px solid #666666;
+}
+.top-nav ul{
+    height: 30px;
+    line-height: 30px;
+}
+.top-nav li:last-child a{
+    border: none;
+    padding-right: 0;
+}
+/* #endregion 顶部导航条结束 */
+
+/* #region头部 */
+.header{
+    height: 120px;
+}
+form{
+    font-size: 0;
+    margin: 42px 0px;
+}
+input{
+    height: 34px;
+    width: 508px;
+    border: 1px #DD302D solid;
+}
+.header .search button{
+    height: 36px;
+    width: 80px;
+    background-color: #DD302D;
+    border: none;
+    vertical-align: top;
+    background-image: url(../image/serch_icon.png);
+    background-repeat: no-repeat;
+    background-position: 28px 6px;
+}
+/* #endregion 头部结束 */
+
+/* #region 主导航 */
+.main-nav{
+    height: 48px;
+    border-bottom: 1px #DD302D solid;
+}
+.all-types{
+    background-color: #DD302D;
+    width: 190px;
+    height: 48px;
+    color: #ECECEC;
+    font-size: 16px;
+    line-height: 48px;
+    text-indent: 46px;
+}
+.main-nav a{
+    font-size: 16px;
+    margin: 0px 10px;
+    color: #333333;
+    line-height: 48px;
+}
+a:hover{
+    /* color: #DD302D; */
+}
+/* #endregion 主导航结束*/
